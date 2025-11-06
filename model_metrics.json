@@ -1,0 +1,4 @@
+{
+    "best_model": "rf_smote",
+    "f1_score": 0.7018
+}
